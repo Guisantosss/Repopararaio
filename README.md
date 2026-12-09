@@ -1,11 +1,6 @@
-# Repositorio de Versionamento do SENAI
+# Prática de Git: versionamento
 
-
-## Título secundario
-# Portfólio SENAI — UC Versionamento
-
-Repositório de trabalho da Unidade Curricular **Versionamento** (16 h)  
-Curso: Qualificação Profissional — Programador Front-End.
+Repositório de trabalho da Unidade Curricular **Versionamento** (16 h) do curso Programador Front-End do SENAI. Os projetos completos estão no [perfil](https://github.com/Guisantosss).
 
 ## Objetivo
 
